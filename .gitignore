@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.preview/
+.checks/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+external/
+outputs/*
+!outputs/README.md
